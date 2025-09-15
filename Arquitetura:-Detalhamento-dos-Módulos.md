@@ -1,8 +1,6 @@
 ## Camada de Visualização
 
-A imagem abaixo foi criada seguindo o modelo fornecido, mas adaptada para os módulos e funcionalidades do RecicleAI.
-
-### Texto da Documentação
+<img width="732" height="552" alt="Camada de Visualização" src="https://github.com/user-attachments/assets/15def2f7-4dd3-4eb9-9377-48fd411c47b5" />
 
 A camada de Visualização é subdividida em três módulos: **Navegação**, **Gestão Pessoal** e **Processos de Reciclagem**. Todos esses módulos ficam contidos dentro de uma **Visualização Principal**, que acompanha o usuário para onde ele for na aplicação, mantendo elementos comuns como cabeçalho e menu.
 
