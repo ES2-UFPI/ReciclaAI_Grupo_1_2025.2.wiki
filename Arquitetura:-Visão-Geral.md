@@ -1,6 +1,6 @@
 ## Visão Geral
 
-[IMAGEM DA VISÃO GERAL]
+<img width="1024" height="848" alt="unnamed" src="https://github.com/user-attachments/assets/bb53aca5-9d4c-4ef4-b9ea-dab73fcd20ca" />
 
 O sistema do **RecicleAI** segue o padrão arquitetural em camadas. Neste caso, três camadas conceituais foram adotadas: **Visualização**, **Lógica** e **Dados**.
 
