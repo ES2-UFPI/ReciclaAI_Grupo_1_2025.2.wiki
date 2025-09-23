@@ -26,7 +26,7 @@ Os módulos não se comunicam entre si diretamente, porém partes do mesmo módu
 
 ## Camada da Lógica
 
-<img width="1717" height="870" alt="mermaid-diagram-2025-09-22-213154" src="https://github.com/user-attachments/assets/fcdfbebc-7989-4876-bf95-a8096962add0" />
+<img width="1215" height="870" alt="mermaid-diagram-2025-09-22-213154" src="https://github.com/user-attachments/assets/1373af8e-555e-4686-81bc-643fdb87df93" />
 
 No projeto RecicleAI, a **Camada da Lógica** é implementada inteiramente no **back-end**, através da aplicação desenvolvida com **Spring Boot**. Ela é o cérebro do sistema, responsável por executar todas as regras de negócio e orquestrar as operações.
 
