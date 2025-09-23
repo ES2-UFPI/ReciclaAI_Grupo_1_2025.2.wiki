@@ -26,7 +26,7 @@ Os módulos não se comunicam entre si diretamente, porém partes do mesmo módu
 
 ## Camada da Lógica
 
-[IMAGEM DA LÓGICA]
+<img width="1717" height="870" alt="mermaid-diagram-2025-09-22-213154" src="https://github.com/user-attachments/assets/fcdfbebc-7989-4876-bf95-a8096962add0" />
 
 No projeto RecicleAI, a **Camada da Lógica** é implementada inteiramente no **back-end**, através da aplicação desenvolvida com **Spring Boot**. Ela é o cérebro do sistema, responsável por executar todas as regras de negócio e orquestrar as operações.
 
@@ -61,7 +61,7 @@ A arquitetura do RecicleAI emprega diversos padrões de projeto para garantir um
 
 ### Diagrama Geral
 
-[IMAGEM DIAGRAMA GERAL]
+<img width="1717" height="870" alt="mermaid-diagram-2025-09-22-213331" src="https://github.com/user-attachments/assets/1cd94a45-fc72-4b0c-9a96-b7cfad677a46" />
 
 A aplicação é dividida em três camadas principais que se comunicam de forma linear: a **Camada de Visualização (Front-end)**, a **Camada da Lógica (Back-end)** e a **Camada de Dados (Banco de Dados)**. O front-end (cliente) faz requisições HTTP para a API REST exposta pelo back-end. O back-end processa essas requisições, interage com o banco de dados PostgreSQL e retorna os dados para o front-end, que então os renderiza para o usuário.
 
@@ -69,13 +69,11 @@ A aplicação é dividida em três camadas principais que se comunicam de forma 
 
 ### Diagrama da Camada da Lógica (Back-end)
 
-[IMAGEM DIAGRAMA CAMADA DE LÓGICA]
+<img width="1717" height="870" alt="mermaid-diagram-2025-09-22-213951" src="https://github.com/user-attachments/assets/83483259-a9f2-478c-9b57-5bb3257bbf0c" />
 
 A lógica é implementada através de classes de Serviço Java. Cada serviço encapsula os casos de uso de seu domínio. Por exemplo, a classe `ColetaService` oferece métodos como `criarNovaColeta()` e `confirmarColeta()`. Esses métodos são chamados pelos `Controllers`, que os expõem como endpoints da API (ex: `POST /api/coletas`).
 
 ### Diagrama da Camada de Dados (Back-end)
-
-[IMAGEM DIAGRAMA CAMADA DE DADOS]
 
 A camada de dados é implementada pelas interfaces do Spring Data JPA (ex: `ColetaRepository`) que estendem `JpaRepository`. Essas interfaces fornecem métodos para operações CRUD prontas para uso. As entidades, como `Coleta.java`, são classes Java anotadas com `@Entity` que o Hibernate mapeia para as tabelas do banco de dados PostgreSQL.
 
@@ -85,11 +83,11 @@ A Camada de Visualização é implementada por meio de componentes React. As set
 
 * **Visualização Principal:** O componente principal (ex: `App.tsx` ou `Layout.tsx`) renderiza os elementos comuns a todas as páginas, como a barra de navegação superior (`TopBar.tsx`) e o rodapé. A `TopBar.tsx` fornece a navegação principal e contém componentes-filho como `ProfileMenu.tsx`, `NotificationsIcon.tsx` e `MessagesIcon.tsx`.
 
-[IMAGEM VISUALIZAÇÃO]
+<img width="2613" height="1590" alt="mermaid-diagram-2025-09-22-214127" src="https://github.com/user-attachments/assets/121860e3-2552-4d75-a5d8-f410e433882f" />
 
 * **Navegação:** Esta parte conta com os componentes de página principais: `HomePage.tsx` (o dashboard), `MapPage.tsx` (para visualização dos pontos de coleta, utilizando componentes-filho como `CollectionMarker.tsx`) e `HistoryPage.tsx` (para o histórico, usando `HistoryItem.tsx`).
 
-[IMAGEM NAVEGAÇÃO]
+<img width="2613" height="1590" alt="mermaid-diagram-2025-09-22-214140" src="https://github.com/user-attachments/assets/fd162bff-9a18-4932-ba11-b063e25b31f7" />
 
 * **Processos de Reciclagem e Gestão Pessoal:** Esta área abrange os componentes de página que gerenciam os fluxos principais e os dados do usuário.
     * `ProfilePage.tsx`: Para o perfil do usuário.
@@ -98,4 +96,4 @@ A Camada de Visualização é implementada por meio de componentes React. As set
     * `ActiveColetaPage.tsx`: Página para acompanhar uma coleta em andamento.
     * `ActiveEntregaPage.tsx`: Página para acompanhar uma entrega em andamento.
 
-[IMAGEM DE PROCESSOS]
+<img width="2613" height="1590" alt="mermaid-diagram-2025-09-22-214150" src="https://github.com/user-attachments/assets/94252b69-5add-4c3a-b57b-d0ecde64bebd" />
