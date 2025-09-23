@@ -3,7 +3,7 @@
 <html><body>
 <!--StartFragment--><html><head></head><body><p>Para criar um projeto com <strong>Vite</strong> e <strong>TypeScript</strong>, você pode seguir os passos abaixo. Esse processo é simples e rápido.</p>
 <hr>
-<h3>✅ Pré-requisitos</h3>
+<h3>Pré-requisitos</h3>
 <ul>
 <li>
 <p><strong>Node.js</strong> (versão 14.18+, 16+ recomendado)</p>
@@ -13,7 +13,7 @@
 </li>
 </ul>
 <hr>
-<h3>🚀 Passo a passo para criar o projeto</h3>
+<h3>Passo a passo para criar o projeto</h3>
 <h4>1. Criar o projeto com Vite</h4>
 <p>Execute o comando abaixo no terminal:</p>
 <pre><code class="language-bash">npm create vite@latest nome-do-projeto -- --template react-ts
