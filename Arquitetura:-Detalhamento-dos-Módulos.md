@@ -1,6 +1,6 @@
 ## Camada de Visualização
 
-<img width="1246" height="783" alt="image" src="https://github.com/user-attachments/assets/9ea33697-78a8-4a7b-b285-426886d48c3c" />
+<img width="732" height="552" alt="Camada de Visualização" src="https://github.com/user-attachments/assets/b8377925-b184-45e7-a11c-87514fe3e567" />
 
 A camada de Visualização é subdividida em três módulos: **Navegação**, **Gestão Pessoal** e **Processos de Reciclagem**. Todos esses módulos ficam contidos dentro de uma **Visualização Principal**, que acompanha o usuário para onde ele for na aplicação, mantendo elementos comuns como cabeçalho e menu.
 
@@ -66,7 +66,7 @@ A arquitetura do RecicleAI emprega diversos padrões de projeto para garantir um
 
 ### Diagrama Geral
 
-<img width="1400" height="600" alt="mermaid-diagram-2025-09-22-213331" src="https://github.com/user-attachments/assets/1cd94a45-fc72-4b0c-9a96-b7cfad677a46" />
+<img width="430" height="856" alt="image" src="https://github.com/user-attachments/assets/d084c68d-a01d-4aa4-b8c7-52ffb9a087e3" />
 
 A aplicação é dividida em três camadas principais que se comunicam de forma linear: a **Camada de Visualização (Front-end)**, a **Camada da Lógica (Back-end)** e a **Camada de Dados (Banco de Dados)**. O front-end (cliente) faz requisições HTTP para a API REST exposta pelo back-end. O back-end processa essas requisições, interage com o banco de dados PostgreSQL e retorna os dados para o front-end, que então os renderiza para o usuário.
 
@@ -74,7 +74,7 @@ A aplicação é dividida em três camadas principais que se comunicam de forma 
 
 ### Diagrama da Camada da Lógica (Back-end)
 
-<img width="1717" height="870" alt="mermaid-diagram-2025-09-22-213951" src="https://github.com/user-attachments/assets/83483259-a9f2-478c-9b57-5bb3257bbf0c" />
+<img width="1734" height="1002" alt="Captura de tela 2025-09-22 215821" src="https://github.com/user-attachments/assets/49b097b4-ca5d-4e78-b70e-795b3bffffcf" />
 
 A lógica é implementada através de classes de Serviço Java. Cada serviço encapsula os casos de uso de seu domínio. Por exemplo, a classe `ColetaService` oferece métodos como `criarNovaColeta()` e `confirmarColeta()`. Esses métodos são chamados pelos `Controllers`, que os expõem como endpoints da API (ex: `POST /api/coletas`).
 
