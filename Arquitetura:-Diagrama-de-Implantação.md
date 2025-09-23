@@ -1,6 +1,6 @@
 ## Diagrama de Implantação
 
-<img width="1474" height="1530" alt="mermaid-diagram-2025-09-22-221007" src="https://github.com/user-attachments/assets/55683122-a2f3-4714-8ded-0ebb38c7e953" />
+<img width="1000" height="1000" alt="mermaid-diagram-2025-09-22-221007" src="https://github.com/user-attachments/assets/55683122-a2f3-4714-8ded-0ebb38c7e953" />
 
 ### **Visão Geral da Implementação e Evolução**
 
