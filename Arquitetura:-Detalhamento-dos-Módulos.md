@@ -34,6 +34,8 @@ Os módulos conceituais (Autenticação e Usuários, Gestão de Coletas, etc.) c
 
 ## Camada de Dados
 
+<img width="1215" height="870" alt="image" src="https://github.com/user-attachments/assets/7a99766a-d2ca-48aa-8b6e-c9a71e3e16f5" />
+
 A **Camada de Dados** também reside exclusivamente no **back-end**. Ela é responsável pela persistência e recuperação de todas as informações da aplicação. É composta por dois elementos principais:
 
 1.  O banco de dados **PostgreSQL**, que armazena os dados de forma relacional.
