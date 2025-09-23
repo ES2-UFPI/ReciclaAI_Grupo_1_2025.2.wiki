@@ -85,7 +85,7 @@ A Camada de Visualização é implementada por meio de componentes React. As set
 
 * **Visualização Principal:** O componente principal (ex: `App.tsx` ou `Layout.tsx`) renderiza os elementos comuns a todas as páginas, como a barra de navegação superior (`TopBar.tsx`) e o rodapé. A `TopBar.tsx` fornece a navegação principal e contém componentes-filho como `ProfileMenu.tsx`, `NotificationsIcon.tsx` e `MessagesIcon.tsx`.
 
-<img width="2613" height="1590" alt="mermaid-diagram-2025-09-22-214127" src="https://github.com/user-attachments/assets/121860e3-2552-4d75-a5d8-f410e433882f" />
+<img width="624" height="1011" alt="image" src="https://github.com/user-attachments/assets/10cb08a2-7b26-4162-aebe-5ec7ac5db684" />
 
 * **Navegação:** Esta parte conta com os componentes de página principais: `HomePage.tsx` (o dashboard), `MapPage.tsx` (para visualização dos pontos de coleta, utilizando componentes-filho como `CollectionMarker.tsx`) e `HistoryPage.tsx` (para o histórico, usando `HistoryItem.tsx`).
 
