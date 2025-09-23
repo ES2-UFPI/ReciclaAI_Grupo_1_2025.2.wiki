@@ -317,11 +317,11 @@ public class PessoaController {
 
 ---
 
-### 13. Testando
+### 12. Testando
 
 Execute a aplicação (`MeuProjetoApplication.java`), e use o Postman, Insomnia ou curl para testar.
 
-### Criar pessoa
+#### Criar pessoa
 
 ```http
 POST http://localhost:8080/pessoas
@@ -333,7 +333,7 @@ Content-Type: application/json
 }
 ```
 
-### Listar pessoas
+#### Listar pessoas
 
 ```http
 GET http://localhost:8080/pessoas
