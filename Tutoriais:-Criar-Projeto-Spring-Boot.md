@@ -162,7 +162,7 @@ O exemplo inclui:
 
 ---
 
-## 1. Dependências no `pom.xml`
+### 7. Dependências no `pom.xml`
 
 Assegure-se de que seu `pom.xml` tenha pelo menos:
 
@@ -198,7 +198,7 @@ Assegure-se de que seu `pom.xml` tenha pelo menos:
 
 ---
 
-## 2. Configuração em `application.properties`
+### 8. Configuração em `application.properties`
 
 No arquivo `src/main/resources/application.properties`:
 
@@ -214,7 +214,7 @@ spring.h2.console.enabled=true
 
 ---
 
-## 3. Entidade: `Pessoa`
+### 9. Entidade: `Pessoa`
 
 **`Pessoa.java`**
 
@@ -266,7 +266,7 @@ public class Pessoa {
 
 ---
 
-## 4. Repositório JPA
+### 10. Repositório JPA
 
 **`PessoaRepository.java`**
 
@@ -282,7 +282,7 @@ public interface PessoaRepository extends JpaRepository<Pessoa, Long> {
 
 ---
 
-## 5. Controller REST
+### 11. Controller REST
 
 **`PessoaController.java`**
 
@@ -317,7 +317,7 @@ public class PessoaController {
 
 ---
 
-## 6. Testando
+### 13. Testando
 
 Execute a aplicação (`MeuProjetoApplication.java`), e use o Postman, Insomnia ou curl para testar.
 
