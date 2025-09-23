@@ -36,6 +36,9 @@ Os módulos conceituais (Autenticação e Usuários, Gestão de Coletas, etc.) c
 
 <img width="624" height="1011" alt="image" src="https://github.com/user-attachments/assets/884f22ca-fb26-4aaf-993f-488976db5a1b" />
 
+<img width="522" height="880" alt="image" src="https://github.com/user-attachments/assets/707f31ad-3858-485a-bb89-b08eda939c34" />
+
+
 A **Camada de Dados** também reside exclusivamente no **back-end**. Ela é responsável pela persistência e recuperação de todas as informações da aplicação. É composta por dois elementos principais:
 
 1.  O banco de dados **PostgreSQL**, que armazena os dados de forma relacional.
@@ -63,7 +66,7 @@ A arquitetura do RecicleAI emprega diversos padrões de projeto para garantir um
 
 ### Diagrama Geral
 
-<img width="1717" height="870" alt="mermaid-diagram-2025-09-22-213331" src="https://github.com/user-attachments/assets/1cd94a45-fc72-4b0c-9a96-b7cfad677a46" />
+<img width="1400" height="600" alt="mermaid-diagram-2025-09-22-213331" src="https://github.com/user-attachments/assets/1cd94a45-fc72-4b0c-9a96-b7cfad677a46" />
 
 A aplicação é dividida em três camadas principais que se comunicam de forma linear: a **Camada de Visualização (Front-end)**, a **Camada da Lógica (Back-end)** e a **Camada de Dados (Banco de Dados)**. O front-end (cliente) faz requisições HTTP para a API REST exposta pelo back-end. O back-end processa essas requisições, interage com o banco de dados PostgreSQL e retorna os dados para o front-end, que então os renderiza para o usuário.
 
