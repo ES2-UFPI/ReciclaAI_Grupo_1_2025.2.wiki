@@ -71,7 +71,7 @@ A aplicação é dividida em três camadas principais que se comunicam de forma 
 
 ### Diagrama da Camada da Lógica (Back-end)
 
-<img width="1734" height="1002" alt="Captura de tela 2025-09-22 215821" src="https://github.com/user-attachments/assets/49b097b4-ca5d-4e78-b70e-795b3bffffcf" />
+<img width="1400" height="800" alt="Captura de tela 2025-09-22 215821" src="https://github.com/user-attachments/assets/49b097b4-ca5d-4e78-b70e-795b3bffffcf" />
 
 A lógica é implementada através de classes de Serviço Java. Cada serviço encapsula os casos de uso de seu domínio. Por exemplo, a classe `ColetaService` oferece métodos como `criarNovaColeta()` e `confirmarColeta()`. Esses métodos são chamados pelos `Controllers`, que os expõem como endpoints da API (ex: `POST /api/coletas`).
 
