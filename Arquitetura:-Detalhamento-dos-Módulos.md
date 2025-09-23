@@ -34,7 +34,7 @@ Os módulos conceituais (Autenticação e Usuários, Gestão de Coletas, etc.) c
 
 ## Camada de Dados
 
-<img width="1088" height="1011" alt="image" src="https://github.com/user-attachments/assets/7e345ec2-7b14-48e0-84b1-dd0390f0f705" />
+<img width="624" height="1011" alt="image" src="https://github.com/user-attachments/assets/884f22ca-fb26-4aaf-993f-488976db5a1b" />
 
 A **Camada de Dados** também reside exclusivamente no **back-end**. Ela é responsável pela persistência e recuperação de todas as informações da aplicação. É composta por dois elementos principais:
 
