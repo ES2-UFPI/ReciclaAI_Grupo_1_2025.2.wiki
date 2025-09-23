@@ -26,8 +26,6 @@ Os módulos não se comunicam entre si diretamente, porém partes do mesmo módu
 
 ## Camada da Lógica
 
-<img width="1215" height="870" alt="mermaid-diagram-2025-09-22-213154" src="https://github.com/user-attachments/assets/1373af8e-555e-4686-81bc-643fdb87df93" />
-
 No projeto RecicleAI, a **Camada da Lógica** é implementada inteiramente no **back-end**, através da aplicação desenvolvida com **Spring Boot**. Ela é o cérebro do sistema, responsável por executar todas as regras de negócio e orquestrar as operações.
 
 Os módulos conceituais (Autenticação e Usuários, Gestão de Coletas, etc.) correspondem a pacotes Java distintos dentro do back-end, cada um contendo classes de Serviço (`@Service`) que implementam a lógica daquele domínio específico. A camada de Lógica recebe requisições da Camada de Visualização (front-end) através de uma API REST, processa essas requisições, interage com a Camada de Dados para persistir ou recuperar informações e, por fim, retorna uma resposta para o front-end.
@@ -37,7 +35,6 @@ Os módulos conceituais (Autenticação e Usuários, Gestão de Coletas, etc.) c
 <img width="624" height="1011" alt="image" src="https://github.com/user-attachments/assets/884f22ca-fb26-4aaf-993f-488976db5a1b" />
 
 <img width="522" height="880" alt="image" src="https://github.com/user-attachments/assets/707f31ad-3858-485a-bb89-b08eda939c34" />
-
 
 A **Camada de Dados** também reside exclusivamente no **back-end**. Ela é responsável pela persistência e recuperação de todas as informações da aplicação. É composta por dois elementos principais:
 
