@@ -85,11 +85,11 @@ A Camada de Visualização é implementada por meio de componentes React. As set
 
 * **Visualização Principal:** O componente principal (ex: `App.tsx` ou `Layout.tsx`) renderiza os elementos comuns a todas as páginas, como a barra de navegação superior (`TopBar.tsx`) e o rodapé. A `TopBar.tsx` fornece a navegação principal e contém componentes-filho como `ProfileMenu.tsx`, `NotificationsIcon.tsx` e `MessagesIcon.tsx`.
 
-<img width="624" height="1011" alt="image" src="https://github.com/user-attachments/assets/10cb08a2-7b26-4162-aebe-5ec7ac5db684" />
+<img width="1206" height="769" alt="image" src="https://github.com/user-attachments/assets/4b4b15da-dbf2-4a16-a9ce-6aa2e7cb753b" />
 
 * **Navegação:** Esta parte conta com os componentes de página principais: `HomePage.tsx` (o dashboard), `MapPage.tsx` (para visualização dos pontos de coleta, utilizando componentes-filho como `CollectionMarker.tsx`) e `HistoryPage.tsx` (para o histórico, usando `HistoryItem.tsx`).
 
-<img width="2613" height="1590" alt="mermaid-diagram-2025-09-22-214140" src="https://github.com/user-attachments/assets/fd162bff-9a18-4932-ba11-b063e25b31f7" />
+<img width="1173" height="762" alt="image" src="https://github.com/user-attachments/assets/697ada22-57ee-4739-95bb-2727683a125a" />
 
 * **Processos de Reciclagem e Gestão Pessoal:** Esta área abrange os componentes de página que gerenciam os fluxos principais e os dados do usuário.
     * `ProfilePage.tsx`: Para o perfil do usuário.
@@ -98,4 +98,4 @@ A Camada de Visualização é implementada por meio de componentes React. As set
     * `ActiveColetaPage.tsx`: Página para acompanhar uma coleta em andamento.
     * `ActiveEntregaPage.tsx`: Página para acompanhar uma entrega em andamento.
 
-<img width="2613" height="1590" alt="mermaid-diagram-2025-09-22-214150" src="https://github.com/user-attachments/assets/94252b69-5add-4c3a-b57b-d0ecde64bebd" />
+<img width="1420" height="400" alt="image" src="https://github.com/user-attachments/assets/38fa91fe-63b4-48d8-a241-25bf42e92cc4" />
