@@ -1,6 +1,6 @@
 ## Camada de Visualização
 
-<img width="732" height="552" alt="Camada de Visualização" src="https://github.com/user-attachments/assets/15def2f7-4dd3-4eb9-9377-48fd411c47b5" />
+<img width="1246" height="783" alt="image" src="https://github.com/user-attachments/assets/9ea33697-78a8-4a7b-b285-426886d48c3c" />
 
 A camada de Visualização é subdividida em três módulos: **Navegação**, **Gestão Pessoal** e **Processos de Reciclagem**. Todos esses módulos ficam contidos dentro de uma **Visualização Principal**, que acompanha o usuário para onde ele for na aplicação, mantendo elementos comuns como cabeçalho e menu.
 
