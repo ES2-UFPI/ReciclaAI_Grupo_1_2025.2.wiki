@@ -1,3 +1,9 @@
+## Vídeo
+
+Clique na imagem para ser redirecionado para o vídeo completo do Tutorial no YouTube.
+
+[![Assista ao vídeo](https://img.youtube.com/vi/M9YvuDeRyuE/hqdefault.jpg)](https://www.youtube.com/watch?v=M9YvuDeRyuE)
+
 ### **Pré-requisitos**
 
 Antes de começar, certifique-se de que você tem o seguinte instalado em sua máquina:
