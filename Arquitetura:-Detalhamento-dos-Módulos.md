@@ -63,7 +63,7 @@ A arquitetura do RecicleAI emprega diversos padrões de projeto para garantir um
 
 ### Diagrama Geral
 
-<img width="430" height="856" alt="image" src="https://github.com/user-attachments/assets/d084c68d-a01d-4aa4-b8c7-52ffb9a087e3" />
+<img width="1150" height="204" alt="mermaid-diagram-2025-09-25-205137" src="https://github.com/user-attachments/assets/9f1401d5-f3d4-4ccc-91e4-69fd715d62c3" />
 
 A aplicação é dividida em três camadas principais que se comunicam de forma linear: a **Camada de Visualização (Front-end)**, a **Camada da Lógica (Back-end)** e a **Camada de Dados (Banco de Dados)**. O front-end (cliente) faz requisições HTTP para a API REST exposta pelo back-end. O back-end processa essas requisições, interage com o banco de dados PostgreSQL e retorna os dados para o front-end, que então os renderiza para o usuário.
 
@@ -71,7 +71,9 @@ A aplicação é dividida em três camadas principais que se comunicam de forma 
 
 ### Diagrama da Camada da Lógica (Back-end)
 
-<img width="1400" height="800" alt="Captura de tela 2025-09-22 215821" src="https://github.com/user-attachments/assets/49b097b4-ca5d-4e78-b70e-795b3bffffcf" />
+<img width="1150" height="700" alt="image" src="https://github.com/user-attachments/assets/220865d1-21fe-4e06-8a0c-194c3bd2c105" />
+
+<img width="1150" height="700" alt="image" src="https://github.com/user-attachments/assets/2b49d948-3b36-41b4-85e6-57dd99fdc7f6" />
 
 A lógica é implementada através de classes de Serviço Java. Cada serviço encapsula os casos de uso de seu domínio. Por exemplo, a classe `ColetaService` oferece métodos como `criarNovaColeta()` e `confirmarColeta()`. Esses métodos são chamados pelos `Controllers`, que os expõem como endpoints da API (ex: `POST /api/coletas`).
 
