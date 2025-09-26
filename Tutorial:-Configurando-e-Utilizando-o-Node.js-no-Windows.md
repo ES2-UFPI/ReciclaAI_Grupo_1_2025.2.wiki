@@ -195,5 +195,5 @@ Agora você já sabe como instalar o Node.js no Windows, configurar um projeto b
 Não se esqueça de explorar a documentação oficial do Node.js para aprender mais sobre os módulos e recursos disponíveis:
 [https://nodejs.org/en/docs/](https://nodejs.org/en/docs/)
 
-# 4. Vídeo Explicando:
+# 6. Vídeo Explicando:
 https://youtu.be/eVXTVWnFas0
