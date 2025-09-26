@@ -20,13 +20,13 @@ https://github.com/user-attachments/assets/a7d695c7-5595-483b-9b72-55b807294e03
 ---
 &nbsp;
 
-3. ## Download e execução
+## 3. Download e execução
   Após o download, execute o instalador como administrador para garantir que o processo seja concluído corretamente.
 
 ---
 &nbsp;
 
-4. ## Configuração da instalação
+## 4. Configuração da instalação
  Durante a instalação, defina:
 
 *  O diretório de instalação;
@@ -40,5 +40,5 @@ https://github.com/user-attachments/assets/a7d695c7-5595-483b-9b72-55b807294e03
 ---
 &nbsp;
 
-5. ## Finalização
+## 5. Finalização
   Concluída a instalação, abra o PostgreSQL (via pgAdmin ou outro cliente configurado) .
