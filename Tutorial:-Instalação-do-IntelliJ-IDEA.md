@@ -7,14 +7,14 @@ https://github.com/user-attachments/assets/688dccbf-932a-41af-90a7-103cd3f185e4
 &nbsp;
 
 # Tutorial de Instalação do IntelliJ IDEA
-## Acesso ao site oficial
+1. ## Acesso ao site oficial
  Acesse o site oficial de download do IntelliJ IDEA através do link:
  [ https://www.jetbrains.com/idea/download/](https://www.jetbrains.com/idea/download/)
 
 ---
 &nbsp;
 
-## Seleção da versão
+2. ## Seleção da versão
   O site disponibiliza duas versões:
 *  Ultimate Edition: versão paga, com recursos avançados.
 *  Community Edition: versão gratuita, recomendada para iniciantes ou uso acadêmico.
@@ -23,7 +23,7 @@ https://github.com/user-attachments/assets/688dccbf-932a-41af-90a7-103cd3f185e4
 ---
 &nbsp;
 
-## Download e execução
+3. ## Download e execução
   Após selecionar a edição desejada, realize o download do instalador.
  Em seguida, execute o arquivo baixado e configure:
 *   O diretório de instalação;
@@ -34,6 +34,6 @@ https://github.com/user-attachments/assets/688dccbf-932a-41af-90a7-103cd3f185e4
 ---
 &nbsp;
 
-## Configuração de Importação
+4. ## Configuração de Importação
  Após isso, execute o IDE e vai  ser mostra as configurações de importações de suas IDEs, ao terminar o programa irá para seu menu inicial.
 ***
