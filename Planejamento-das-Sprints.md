@@ -14,7 +14,7 @@
 
 | Papel | Nome(s) |
 | :--- | :--- |
-| **Product Owner (PO)** | *[Nome do PO]* |
+| **Product Owner (PO)** | *[Zacarias Seriano]* |
 | **Scrum Master** | *[Nome do Scrum Master]* |
 | **Desenvolvedor(a) Back-end**| JoaoLopes42, oliveiraleticialopes, EmmanuelMotaGuimaraes |
 | **Desenvolvedor(a) Front-end**| *[Nomes dos Devs Front-end]* |
@@ -25,6 +25,8 @@ O foco principal desta Sprint é construir a base para o cadastro dos três perf
 
 | Atividade | Issue | Pontos | Responsável | Finalizada |
 | :--- | :--- | :--- | :--- | :--- |
+| Design: Telas de Cadastro para Perfis de Usuário (Produtor, Coletor, Beneficiador) | [#28](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/28)  | A definir | zacseriano | [ ] |
+| Configuração de Ambiente Local | [#27](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/27)  | A definir | zacseriano | [ ] |
 | Cadastro de Receptor (Backend) | [#33](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/33) | A definir | JoaoLopes42 | [ ] |
 | Cadastro de Produtor (Backend) | [#29](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/29) | A definir | oliveiraleticialopes | [ ] |
 | Cadastro de Coletor (Backend) | [#32](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/32) | A definir | EmmanuelMotaGuimaraes| [ ] |
