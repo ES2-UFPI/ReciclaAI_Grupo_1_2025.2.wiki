@@ -99,10 +99,10 @@ Todos os itens não concluídos serão reavaliados e repriorizados no planejamen
 
 | Membro | Desempenho | Avaliação |
 | :--- | :--- | :---: |
-| [Zacarias Seriano](https://github.com/zacseriano) | Executou com êxito suas atividades de planejamento e liderança, pode melhorar as suas soft skills para com o resto da equipe | 1.7 |
-| [Emmanuel Mota](https://github.com/EmmanuelMotaGuimaraes) | Finalizou sua atividade dentro da Sprint, demonstrou proatividade e compromisso | 1.2 |
-| [João Lopes](https://github.com/JoaoLopes42) | Não concluiu sua atividade dentro da Sprint, por momentos demonstrou proatividade mas sem muita atenção e cuidado com os prazos. | 0.7 |
-| [Leticia Lopes](https://github.com/oliveiraleticialopes) | Não concluiu sua atividade dentro da Sprint, deixou a desejar na integração e comunicação com o resto da equipe. | 0.4 |
+| [Zacarias Seriano](https://github.com/zacseriano) | Executou com êxito suas atividades de planejamento e liderança, pode melhorar as suas soft skills para com o resto da equipe | 1.0 |
+| [Emmanuel Mota](https://github.com/EmmanuelMotaGuimaraes) | Finalizou sua atividade dentro da Sprint, demonstrou proatividade e compromisso | 1.0 |
+| [João Lopes](https://github.com/JoaoLopes42) | Não concluiu sua atividade dentro da Sprint, por momentos demonstrou proatividade mas sem muita atenção e cuidado com os prazos. | 1.0 |
+| [Leticia Lopes](https://github.com/oliveiraleticialopes) | Não concluiu sua atividade dentro da Sprint, deixou a desejar na integração e comunicação com o resto da equipe. | 1.0 |
 
 
 
