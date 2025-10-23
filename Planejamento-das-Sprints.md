@@ -48,11 +48,11 @@ O foco principal desta Sprint é construir duas funcionalidades chave: o fluxo c
 | **Agendar Coleta como Produtor** | `[BACKEND]` Endpoint para Listagem de Eventos de Coleta por Bairro | [#41](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/41) | 5 | Equipe Back-end | ☐ |
 | **Agendar Coleta como Produtor** | `[BACKEND]` Endpoint para Produtor Agendar Coleta em um Evento | [#42](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/42) | 8 | [Leticia Lopes](https://github.com/oliveiraleticialopes) | ☐ |
 | **Agendar Coleta como Produtor** | `[INTEGRATION]` Integrar Fluxo de Agendamento de Coleta | [#43](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/43) | 5 | Equipe Full-stack | ☐ |
-| **Inventário para Receptor** | `[FRONTEND]` Tela de Visualização de Inventário | [#44](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/44) | 5 | [Zacarias Seriano](https://github.com/zacseriano) | ✅ |
-| **Inventário para Receptor** | `[FRONTEND]` Tela de Adição de Item no Inventário | [#45](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/45) | 8 | [Zacarias Seriano](https://github.com/zacseriano) | ✅ |
-| **Inventário para Receptor** | `[BACKEND]` Endpoint para Visualizar o Inventário | [#46](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/46) | 5 | [João Lopes](https://github.com/JoaoLopes42) | ☐ |
-| **Inventário para Receptor** | `[BACKEND]` Endpoint para Adicionar Item no Inventário | [#47](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/47) | 5 | [Emmanuel Mota](https://github.com/EmmanuelMotaGuimaraes) | ✅ |
-| **Inventário para Receptor** | `[INTEGRATION]` Integrar Tela de Inventário com API | [#48](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/48) | 5 | Equipe Full-stack | ☐ |
+| **Inventário para Produtor** | `[FRONTEND]` Tela de Visualização de Inventário | [#44](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/44) | 5 | [Zacarias Seriano](https://github.com/zacseriano) | ✅ |
+| **Inventário para Produtor** | `[FRONTEND]` Tela de Adição de Item no Inventário | [#45](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/45) | 8 | [Zacarias Seriano](https://github.com/zacseriano) | ✅ |
+| **Inventário para Produtor** | `[BACKEND]` Endpoint para Visualizar o Inventário | [#46](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/46) | 5 | [João Lopes](https://github.com/JoaoLopes42) | ☐ |
+| **Inventário para Produtor** | `[BACKEND]` Endpoint para Adicionar Item no Inventário | [#47](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/47) | 5 | [Emmanuel Mota](https://github.com/EmmanuelMotaGuimaraes) | ✅ |
+| **Inventário para Produtor** | `[INTEGRATION]` Integrar Tela de Inventário com API | [#48](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/48) | 5 | Equipe Full-stack | ☐ |
 
 
 ## **Sprint Review**
