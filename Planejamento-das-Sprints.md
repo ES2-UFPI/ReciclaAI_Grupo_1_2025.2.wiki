@@ -104,5 +104,66 @@ Todos os itens não concluídos serão reavaliados e repriorizados no planejamen
 | [João Lopes](https://github.com/JoaoLopes42) | Executou com êxito suas atividades. | 1.0 |
 | [Leticia Lopes](https://github.com/oliveiraleticialopes) | Executou com êxito suas atividades. | 1.0 |
 
+# **Período Pós-Sprint 1 (23 a 27 de Outubro de 2025)**
+
+A versão `0.1.1` do **RecicleAI** foi construída durante o período **pós-Sprint 1 (23 a 27 de Outubro de 2025)**, com o objetivo de consolidar e finalizar todas as tarefas pendentes identificadas durante o review da Sprint anterior.
+Esta etapa teve como foco principal **garantir a estabilidade e coerência entre o front-end e o back-end**, bem como **corrigir inconsistências visuais** e **preparar o sistema para as próximas entregas**.
+
+Com isso, a plataforma alcança sua **primeira versão funcional e integrada**, permitindo o fluxo completo do perfil **Produtor**, desde o gerenciamento de inventário até o agendamento de coletas.
+
+Durante este período, foram realizadas diversas atividades técnicas e de refinamento que resultaram na **release `v0.1.1`**, conforme os objetivos estabelecidos no encerramento da Sprint 1.
+
+## **1. Integração do Front-End com o Back-End**
+
+* Conclusão dos endpoints de **listagem e agendamento de coletas** (`#41` e `#42`), conectando-os às telas do Produtor.
+* Integração das telas de **Inventário** com os serviços de API (`#46` e `#47`), permitindo a visualização e adição de materiais em tempo real.
+* Implementação da **integração inicial completa** do fluxo de agendamento de coleta (`#43`), com testes de comunicação entre as camadas.
+
+## **2. Correções e Ajustes Visuais**
+
+* Refinamento da **tela de listagem de eventos de coleta**, aprimorando espaçamentos, fontes e ícones.
+* Ajuste do **formulário de preenchimento de itens da coleta**, garantindo compatibilidade com dados reais da API.
+* Melhoria na **tela de inventário** e no **modal de adição de item**, com feedback visual após a operação de inclusão.
+* Correção de erros de layout e inconsistências de cores em dispositivos móveis.
+
+## **3. Padronização e Otimização do Código**
+
+* Organização da estrutura de componentes do front-end para facilitar manutenção e futuras expansões.
+* Padronização de botões, formulários e modais, aplicando boas práticas de design de interface.
+* Atualização de ícones representando os tipos de materiais recicláveis: **Garrafa de Vidro**, **Garrafa PET**, **Latinha de Alumínio** e **Papelão**, agora usados em todas as telas de inventário e coleta.
+
+## **4. Documentação e Consolidação**
+
+* Criação do **milestone “Sprint 1 - Conclusão e Release 0.1.1”**, registrando todas as issues concluídas neste ciclo.
+* Atualização das descrições de issues e das notas de release no repositório do GitHub.
+* Inclusão das telas atualizadas no **protótipo público**, refletindo fielmente o estado atual do sistema.
 
 
+---
+
+## **Itens Concluídos na Release 0.1.1**
+
+| Issue                                                                 | Descrição                                    | Status |
+| :-------------------------------------------------------------------- | :------------------------------------------- | :----: |
+| [#41](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/41) | Endpoint de listagem de eventos de coleta    |    ✅   |
+| [#42](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/42) | Endpoint de agendamento de coleta            |    ✅   |
+| [#43](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/43) | Integração do fluxo de agendamento de coleta |    ✅   |
+| [#46](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/46) | Endpoint de visualização de inventário       |    ✅   |
+| [#47](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/47) | Endpoint de adição de item ao inventário     |    ✅   |
+| [#48](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/48) | Integração inicial entre telas e endpoints   |    ✅   |
+
+---
+
+## **Status de Desenvolvimento e Limitações**
+
+* **Integração Concluída:** O fluxo completo do Produtor agora está funcional, com comunicação entre as camadas de front-end e back-end.
+* **Fluxos Estáveis:** As telas de inventário e agendamento operam de forma consistente e integrada.
+* **Correções Aplicadas:** Bugs visuais e lógicos identificados na Sprint 1 foram resolvidos.
+* **Limitação:** O módulo do **Coletor** ainda não foi iniciado e será abordado na próxima sprint.
+
+---
+
+## **Conclusão**
+
+O período pós-Sprint 1 consolidou a primeira versão estável e funcional do **RecicleAI**, encerrando todas as pendências abertas e marcando a entrega da release `v0.1.1`.
+Com a integração concluída e a base visual padronizada, o projeto segue para a **Sprint 2** com foco em expansão de funcionalidades e consolidação da arquitetura.
