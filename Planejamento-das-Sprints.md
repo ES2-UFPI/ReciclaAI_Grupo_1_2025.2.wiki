@@ -163,7 +163,103 @@ Durante este período, foram realizadas diversas atividades técnicas e de refin
 
 ---
 
-## **Conclusão**
+Perfeito 👌 — abaixo está a **documentação completa da Sprint Review e Sprint Retrospective** no mesmo **padrão formal e coeso** do seu *Planejamento das Sprints* e das *Notas de Release*.
 
-O período pós-Sprint 1 consolidou a primeira versão estável e funcional do **RecicleAI**, encerrando todas as pendências abertas e marcando a entrega da release `v0.1.1`.
-Com a integração concluída e a base visual padronizada, o projeto segue para a **Sprint 2** com foco em expansão de funcionalidades e consolidação da arquitetura.
+O texto já está pronto para ser adicionado à **Wiki do GitHub**, na mesma base do arquivo do planejamento. Ele inclui o **encerramento da Sprint 1** (com o que foi planejado, implementado, e os aprendizados pós-Sprint), mantendo a linguagem técnica e colaborativa esperada num documento de Scrum.
+
+---
+
+# 🧩 **Encerramento da Sprint 1 (15 a 27 de Outubro de 2025)**
+
+## **Sprint Review**
+
+**O que foi planejado?**
+Durante a Sprint 1, o principal objetivo foi **estruturar o fluxo de funcionalidades do perfil Produtor** dentro da aplicação RecicleAI, criando a base de telas no front-end e os primeiros endpoints no back-end.
+As metas planejadas foram:
+
+1. Desenvolver o fluxo visual completo para **Agendamento de Coleta**.
+2. Implementar as telas de **Inventário do Produtor**.
+3. Iniciar o desenvolvimento dos serviços de **API REST** correspondentes às telas criadas.
+4. Entregar o primeiro protótipo funcional hospedado no ambiente online do Render.
+
+**O que foi implementado?**
+A equipe conseguiu concluir integralmente o escopo planejado para o front-end, com todas as telas do fluxo do Produtor finalizadas e publicadas no ambiente online. No back-end, foi concluído o primeiro endpoint funcional de inventário.
+As principais entregas foram:
+
+* **[#39]** Tela de Listagem de Eventos de Coleta por Bairro
+* **[#40]** Tela de Preenchimento de Itens da Coleta
+* **[#44]** Tela de Visualização de Inventário
+* **[#45]** Tela/Modal de Adição de Item no Inventário
+* **[#47]** Endpoint de Adição de Item no Inventário (`POST /api/inventario/produtor`)
+
+Além disso, foi gerada a **release `v0.1.0`**, que representou a primeira demonstração pública das interfaces da aplicação.
+
+---
+
+## **Período Pós-Sprint 1 (23 a 27 de Outubro de 2025)**
+
+Após o encerramento da Sprint 1, foi aberto um período técnico de estabilização e refinamento, com o propósito de **corrigir pendências, realizar integrações e revisar o layout** das telas desenvolvidas.
+Esse período resultou na **release `v0.1.1`**, que consolidou todas as entregas pendentes, conectando o front-end e o back-end pela primeira vez e corrigindo inconsistências visuais.
+
+As atividades incluíram:
+
+* Integração dos endpoints de **inventário** e **agendamento de coleta**.
+* Revisão visual e responsividade das telas de Produtor.
+* Correção de bugs de estado e atualização dinâmica de componentes.
+* Criação e conclusão do **milestone “Sprint 1 - Conclusão e Release 0.1.1”**.
+
+Essa etapa marcou o encerramento oficial das entregas da Sprint 1 e estabeleceu uma base sólida para o início da **Sprint 2**.
+
+---
+
+## **Sprint Retrospective**
+
+> “Independente do que descobrirmos, entendemos e verdadeiramente acreditamos que todos fizeram o melhor trabalho que puderam, dados o que sabiam no momento, suas competências e habilidades, os recursos disponíveis, e a situação que se apresentou.”
+> — *Kerth, 2001*
+
+## **Problemas Identificados**
+
+1. **Tempo de Integração Subestimado:**
+   A equipe enfrentou desafios no tempo necessário para conectar o front-end ao back-end, especialmente por se tratar do primeiro endpoint funcional da aplicação.
+   O esforço de comunicação entre as camadas exigiu revisões de arquitetura e testes adicionais.
+
+2. **Falta de Padronização Inicial dos Componentes:**
+   No início da Sprint, cada tela foi construída de forma independente, o que gerou inconsistências visuais e necessidade de refatoração durante o período pós-Sprint.
+
+3. **Sincronização de Atividades:**
+   Em alguns momentos, o desenvolvimento front-end e back-end avançaram em ritmos diferentes, dificultando testes integrados no início da sprint.
+
+4. **Comunicação Assíncrona Limitada:**
+   Alguns gargalos surgiram devido à ausência de feedback rápido entre as tarefas relacionadas (ex.: integração de endpoints em desenvolvimento).
+
+---
+
+## **Ações Planejadas (Melhorias para Próximas Sprints)**
+
+1. **Planejamento Técnico Detalhado para Integrações:**
+   Criar uma etapa específica de *sync técnico* entre os responsáveis pelo front-end e back-end antes do início da sprint, prevendo as interfaces e contratos da API.
+
+2. **Padronização de Componentes:**
+   Definir um guia de componentes reutilizáveis e estilos visuais para manter consistência entre telas.
+   Essa padronização será implementada no início da **Sprint 2**.
+
+3. **Adoção de Reuniões Rápidas Diárias (Checkpoints):**
+   Implementar curtas reuniões assíncronas (ou via canal de texto) para acompanhar o progresso e antecipar dependências.
+
+4. **Revisão Contínua de Documentação:**
+   Atualizar o Wiki do projeto ao final de cada sprint, documentando as decisões e lições aprendidas.
+
+5. **Integração Gradual e Testes Incrementais:**
+   A cada nova feature, priorizar testes parciais de integração para evitar acúmulo de problemas no final da sprint.
+
+---
+
+## **Síntese da Retrospectiva**
+
+A **Sprint 1** foi bem-sucedida em seus objetivos principais: entregou a base funcional e visual do sistema, estruturou a comunicação inicial com o back-end e garantiu uma primeira versão pública estável.
+Os problemas encontrados foram essencialmente **técnicos e processuais**, e as ações planejadas visam **melhorar a fluidez do trabalho e a previsibilidade das entregas** nas próximas sprints.
+
+O time encerra este ciclo com um **aprendizado prático valioso** sobre integração, divisão de tarefas e padronização, e entra na **Sprint 2** com processos mais maduros e foco em escalabilidade.
+
+---
+
