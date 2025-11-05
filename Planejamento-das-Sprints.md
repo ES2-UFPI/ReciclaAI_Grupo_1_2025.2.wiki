@@ -262,6 +262,5 @@ Os problemas encontrados foram essencialmente **técnicos e processuais**, e as 
 O time encerra este ciclo com um **aprendizado prático valioso** sobre integração, divisão de tarefas e padronização, e entra na **Sprint 2** com processos mais maduros e foco em escalabilidade.
 
 ---
-[text](url)
-##Sprint Dois 
+
 
