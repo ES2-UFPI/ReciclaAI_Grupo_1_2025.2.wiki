@@ -13,7 +13,7 @@
 | Data | Versão | Descrição | Ator |
 | :--- | :--- | :--- | :--- |
 | 18/10/2025 | 1.0 | Sprint 1: Planejamento das histórias "Agendar Coleta" e "Inventário" | [Zacarias Seriano](https://github.com/zacseriano) |
-| 11/11/2025 | 2.0 | Sprint 2: Planejamento das histórias "Criar Disponibilidade de coleta" "Validar Evento de Entrega para Coletor" | [Zacarias Seriano](https://github.com/zacseriano) [Leticia Lopes](https://github.com/oliveiraleticialopes) [Emmanuel Mota](https://github.com/EmmanuelMotaGuimarae) [João Lopes](https://github.com/EmmanuelMotaGuimarae) |
+| 11/11/2025 | 2.0 | Sprint 2: Planejamento das histórias "Criar Disponibilidade de coleta" "Validar Evento de Entrega para Coletor" "Agendar Evento de Beneficiamento como Coletor" "Inventário para Coletor e Receptor" "Criar disponibilidade de Beneficiamento como Receptor" "Validar Evento de Beneficiamento para Receptor" | [Zacarias Seriano](https://github.com/zacseriano) [Leticia Lopes](https://github.com/oliveiraleticialopes) [Emmanuel Mota](https://github.com/EmmanuelMotaGuimarae) [João Lopes](https://github.com/EmmanuelMotaGuimarae) |
 
 -----
 
