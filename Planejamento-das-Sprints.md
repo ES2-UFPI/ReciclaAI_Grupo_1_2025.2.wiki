@@ -290,8 +290,8 @@ O foco principal desta Sprint é construir todas as funcionalidades do perfil Co
 
 | Backlog Item | Atividade | Issue | Pontos | Responsável | Finalizada |
 | :--- | :--- | :--- | :--- | :--- | :---: |
-| **Criar Disponibilidade de Coleta como Coletor** | `[FRONTEND]` Criar tela de Criação/Listagem de Disponibilidade de Coleta | [#60](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/60) | 5 | [Zacarias Seriano](https://github.com/zacseriano) 
-| **Criar Disponibilidade de Coleta como Coletor** | `[FRONTEND]` Criar tela do Menu: Coletas Recebidas | [#61](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/61) | 5 | [Zacarias Seriano](https://github.com/zacseriano) 
+| **Criar Disponibilidade de Coleta como Coletor** | `[FRONTEND]` Criar tela de Criação/Listagem de Disponibilidade de Coleta | [#60](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/60) | 5 | [Zacarias Seriano](https://github.com/zacseriano) | ☐ | 
+| **Criar Disponibilidade de Coleta como Coletor** | `[FRONTEND]` Criar tela do Menu: Coletas Recebidas | [#61](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/61) | 5 | [Zacarias Seriano](https://github.com/zacseriano) | ☐ | 
 | **Criar Disponibilidade de Coleta como Coletor** | `[BACKEND]` Criar um endpoint POST de criar entidade Coleta | [#62](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/62) | 8 | [Emmanuel Mota](https://github.com/EmmanuelMotaGuimaraes) | ☐ |
 | **Criar Disponibilidade de Coleta como Coletor** | `[BACKEND]` Criar Endpoint de Listagem de Coleta por Coletor | [#63](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/63) | 5 | [João Lopes](https://github.com/EmmanuelMotaGuimarae) | ☐ |
 | **Criar Disponibilidade de Coleta como Coletor** | `[BACKEND]` Criar endpoint de listagem de EventoColeta Agendada por Coletor | [#464](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/64) | 5 | [Leticia Lopes](https://github.com/oliveiraleticialopes) | ☐ |
@@ -304,14 +304,12 @@ O foco principal desta Sprint é construir todas as funcionalidades do perfil Co
 | **Agendar Evento de Beneficiamento como Coletor** | `[FRONTEND]` Tela para listagem de EventoBeneficiamento por Bairro | [#81](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/81) | 5 | [EQUIPE FULLSTACK] | ☐ |
 | **Agendar Evento de Beneficiamento como Coletor** | `[FRONTEND]` Tela de Preenchimento de Itens do EventoBeneficiamento | [#82](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/82) | 5 | [EQUIPE FULLSTACK] | ☐ |
 | **Agendar Evento de Beneficiamento como Coletor** | `[INTEGRATION]` Integrar fluxo completo do backend e frontend | [#83](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/83) | 5 | [EQUIPE FULLSTACK] | ☐ |
-| *Inventário para Coletor e Receptor* | [FRONTEND] Fazer o Frontend buscar o ID do Usuário Logado | [#72](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/72) | 5 | [EQUIPE FULLSTACK] | ☐ |
-| *Criar disponibilidade de Beneficiamento como Receptor* | [FRONTEND] Criar estruturas da nova entidade Beneficiamento
- | [#73](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/73) | 5 | [EQUIPE FULLSTACK] | ☐ |
-| *Criar disponibilidade de Beneficiamento como Receptor* | [BACKEND] Tela de Listagem para Beneficiamento por Receptor
- | [#74](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/74) | 8 | [EQUIPE FULLSTACK] | ☐ |
-| *Criar disponibilidade de Beneficiamento como Receptor* | [[BACKEND] Criar Endpoint POST de criação de Beneficiamento](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/75) | [#75](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/75) | 5 | [EQUIPE FULLSTACK]  | ☐ |
-| *Criar disponibilidade de Beneficiamento como Receptor* | [[FRONTEND] Tela de Listagem de Beneficiamento](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/76) | [#76](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/76) | 5 | [EQUIPE FULLSTACK]  | ☐ |
-| *Criar disponibilidade de Beneficiamento como Receptor* | [FRONTEND] Tela de Criação de Beneficiamento | [#77](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/77) | 8 | [EQUIPE FULLSTACK] | ☐ |
-| *Criar disponibilidade de Beneficiamento como Receptor* | [INTEGRATION] Integrar Fluxo Completo do Backend com o Frontend | [#78](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/78) | 8 | [EQUIPE FULLSTACK] | ☐ |
+| *Inventário para Coletor e Receptor* | `[FRONTEND]` Fazer o Frontend buscar o ID do Usuário Logado | [#72](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/72) | 5 | [EQUIPE FULLSTACK] | ☐ |
+| *Criar disponibilidade de Beneficiamento como Receptor* | `[FRONTEND]` Criar estruturas da nova entidade Beneficiamento| [#73](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/73) | 5 | [EQUIPE FULLSTACK] | ☐ |
+| *Criar disponibilidade de Beneficiamento como Receptor* | `[BACKEND]` Tela de Listagem para Beneficiamento por Receptor| [#74](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/74) | 8 | [EQUIPE FULLSTACK] | ☐ |
+| *Criar disponibilidade de Beneficiamento como Receptor* | `[BACKEND]` Criar Endpoint POST de criação de Beneficiamento|[#75](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/75) | 5 | [EQUIPE FULLSTACK]  | ☐ |
+| *Criar disponibilidade de Beneficiamento como Receptor* | `[FRONTEND]` Tela de Listagem de Beneficiamento|[#76](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/76) | 5 | [EQUIPE FULLSTACK]  | ☐ |
+| *Criar disponibilidade de Beneficiamento como Receptor* | `[FRONTEND]` Tela de Criação de Beneficiamento | [#77](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/77) | 8 | [EQUIPE FULLSTACK] | ☐ |
+| *Criar disponibilidade de Beneficiamento como Receptor* | `[INTEGRATION]` Integrar Fluxo Completo do Backend com o Frontend | [#78](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/78) | 8 | [EQUIPE FULLSTACK] | ☐ |
 
 
