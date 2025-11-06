@@ -280,8 +280,8 @@ O time encerra este ciclo com um **aprendizado prático valioso** sobre integra�
 
 | Papel | Nome(s) |
 | :--- | :--- |
-| **Product Owner (PO)** | [Zacarias Seriano](https://github.com/zacseriano) |
-| **Scrum Master** | [Zacarias Seriano](https://github.com/zacseriano) |
+| **Product Owner (PO)** | [Emmanuel Mota](https://github.com/EmmanuelMotaGuimaraes) |
+| **Scrum Master** | [Leticia Lopes](https://github.com/oliveiraleticialopes) |
 | **Desenvolvedor(a) Back-end**| [João Lopes](https://github.com/JoaoLopes42), [Leticia Lopes](https://github.com/oliveiraleticialopes), [Emmanuel Mota](https://github.com/EmmanuelMotaGuimaraes)|
 | **Desenvolvedor(a) Front-end**| [Zacarias Seriano](https://github.com/zacseriano) |
 
