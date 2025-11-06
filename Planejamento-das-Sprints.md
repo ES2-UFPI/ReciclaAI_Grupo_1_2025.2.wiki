@@ -299,4 +299,10 @@ O foco principal desta Sprint é construir todas as funcionalidades do perfil Co
 | **Validar Evento de Entrega para Coletor** | `[BACKEND]`Criar endpoint PUT para atualizar Evento Coleta | [#68](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/68) | 8 | [EQUIPE FULLSTACK] | ☐ |
 | **Validar Evento de Entrega para Coletor** | `[FRONTEND]`Criar Tela de Confirmação de Evento Coleta | [#70](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/70) | 8 | [EQUIPE FULLSTACK] | ☐ |
 | **Validar Evento de Entrega para Coletor** | `[INTEGRATION]`Integrar o Fluxo completo de Validação de Entrega | [#71](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/71) | 8 | [EQUIPE FULLSTACK] | ☐ |
+| **Agendar Evento de Beneficiamento como Coletor** | `[BACKEND]` Criar endpoint de Listagem de EventoBeneficiamento por Bairro | [#79](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/79) | 5 | [EQUIPE FULLSTACK] | ☐ |
+| **Agendar Evento de Beneficiamento como Coletor** | `[BACKEND]` Criar endpoint para preencher os itens do EventoBeneficiamento | [#80](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/80) | 5 | [EQUIPE FULLSTACK] | ☐ |
+| **Agendar Evento de Beneficiamento como Coletor** | `[FRONTEND]` Tela para listagem de EventoBeneficiamento por Bairro | [#81](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/81) | 5 | [EQUIPE FULLSTACK] | ☐ |
+| **Agendar Evento de Beneficiamento como Coletor** | `[FRONTEND]` Tela de Preenchimento de Itens do EventoBeneficiamento | [#82](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/82) | 5 | [EQUIPE FULLSTACK] | ☐ |
+| **Agendar Evento de Beneficiamento como Coletor** | `[INTEGRATION]` Integrar fluxo completo do backend e frontend | [#83](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/83) | 5 | [EQUIPE FULLSTACK] | ☐ |
+
 
