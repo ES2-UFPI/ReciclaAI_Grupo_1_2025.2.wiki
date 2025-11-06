@@ -13,7 +13,7 @@
 | Data | Versão | Descrição | Ator |
 | :--- | :--- | :--- | :--- |
 | 18/10/2025 | 1.0 | Sprint 1: Planejamento das histórias "Agendar Coleta" e "Inventário" | [Zacarias Seriano](https://github.com/zacseriano) |
-| 18/10/2025 | 2.0 | Sprint 2: Planejamento das histórias "Criar Disponibilidade de coleta" "Validar Evento de Entrega para Coletor" | [Zacarias Seriano](https://github.com/zacseriano) |
+| 11/11/2025 | 2.0 | Sprint 2: Planejamento das histórias "Criar Disponibilidade de coleta" "Validar Evento de Entrega para Coletor" | [Zacarias Seriano](https://github.com/zacseriano)[Leticia Lopes](https://github.com/oliveiraleticialopes)[Emmanuel Mota](https://github.com/EmmanuelMotaGuimarae)[João Lopes](https://github.com/EmmanuelMotaGuimarae) |
 
 -----
 
@@ -293,7 +293,7 @@ O foco principal desta Sprint é construir todas as funcionalidades do perfil Co
 | **Criar Disponibilidade de Coleta como Coletor** | `[FRONTEND]` Criar tela de Criação/Listagem de Disponibilidade de Coleta | [#60](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/60) | 5 | [Zacarias Seriano](https://github.com/zacseriano) 
 | **Criar Disponibilidade de Coleta como Coletor** | `[FRONTEND]` Criar tela do Menu: Coletas Recebidas | [#61](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/61) | 5 | [Zacarias Seriano](https://github.com/zacseriano) 
 | **Criar Disponibilidade de Coleta como Coletor** | `[BACKEND]` Criar um endpoint POST de criar entidade Coleta | [#62](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/62) | 8 | [Emmanuel Mota](https://github.com/EmmanuelMotaGuimaraes) | ☐ |
-| **Criar Disponibilidade de Coleta como Coletor** | `[BACKEND]` Criar Endpoint de Listagem de Coleta por Coletor | [#63](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/63) | 5 | [João Lopes](https://github.com/JoaoLopes42) | ☐ |
+| **Criar Disponibilidade de Coleta como Coletor** | `[BACKEND]` Criar Endpoint de Listagem de Coleta por Coletor | [#63](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/63) | 5 | [João Lopes](https://github.com/EmmanuelMotaGuimarae) | ☐ |
 | **Criar Disponibilidade de Coleta como Coletor** | `[BACKEND]` Criar endpoint de listagem de EventoColeta Agendada por Coletor | [#464](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/64) | 5 | [Leticia Lopes](https://github.com/oliveiraleticialopes) | ☐ |
 | **Criar Disponibilidade de Coleta como Coletor** | `[INTEGRATION]` Integrar Telas e Backend da História | [#65](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/65) | 8 | [EQUIPE FULLSTACK] | ☐ |
 | **Validar Evento de Entrega para Coletor** | `[BACKEND]`Criar endpoint PUT para atualizar Evento Coleta | [#68](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/68) | 8 | [EQUIPE FULLSTACK] | ☐ |
