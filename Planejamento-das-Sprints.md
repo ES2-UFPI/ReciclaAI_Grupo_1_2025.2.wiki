@@ -304,5 +304,14 @@ O foco principal desta Sprint é construir todas as funcionalidades do perfil Co
 | **Agendar Evento de Beneficiamento como Coletor** | `[FRONTEND]` Tela para listagem de EventoBeneficiamento por Bairro | [#81](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/81) | 5 | [EQUIPE FULLSTACK] | ☐ |
 | **Agendar Evento de Beneficiamento como Coletor** | `[FRONTEND]` Tela de Preenchimento de Itens do EventoBeneficiamento | [#82](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/82) | 5 | [EQUIPE FULLSTACK] | ☐ |
 | **Agendar Evento de Beneficiamento como Coletor** | `[INTEGRATION]` Integrar fluxo completo do backend e frontend | [#83](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/83) | 5 | [EQUIPE FULLSTACK] | ☐ |
+| *Inventário para Coletor e Receptor* | [FRONTEND] Fazer o Frontend buscar o ID do Usuário Logado | [#72](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/72) | 5 | [EQUIPE FULLSTACK] | ☐ |
+| *Criar disponibilidade de Beneficiamento como Receptor* | [FRONTEND] Criar estruturas da nova entidade Beneficiamento
+ | [#73](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/73) | 5 | [EQUIPE FULLSTACK] | ☐ |
+| *Criar disponibilidade de Beneficiamento como Receptor* | [BACKEND] Tela de Listagem para Beneficiamento por Receptor
+ | [#74](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/74) | 8 | [EQUIPE FULLSTACK] | ☐ |
+| *Criar disponibilidade de Beneficiamento como Receptor* | [[BACKEND] Criar Endpoint POST de criação de Beneficiamento](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/75) | [#75](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/75) | 5 | [EQUIPE FULLSTACK]  | ☐ |
+| *Criar disponibilidade de Beneficiamento como Receptor* | [[FRONTEND] Tela de Listagem de Beneficiamento](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/76) | [#76](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/76) | 5 | [EQUIPE FULLSTACK]  | ☐ |
+| *Criar disponibilidade de Beneficiamento como Receptor* | [FRONTEND] Tela de Criação de Beneficiamento | [#77](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/77) | 8 | [EQUIPE FULLSTACK] | ☐ |
+| *Criar disponibilidade de Beneficiamento como Receptor* | [INTEGRATION] Integrar Fluxo Completo do Backend com o Frontend | [#78](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/78) | 8 | [EQUIPE FULLSTACK] | ☐ |
 
 
