@@ -4,6 +4,7 @@
 
 ### Atalhos
   * [1ª Sprint](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/wiki/Planejamento-das-Sprints#1ª-sprint)
+  * [2ª Sprint](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/wiki/Planejamento-das-Sprints#2ª-sprint) 
   * [Histórico de revisões deste documento](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/wiki/Planejamento-das-Sprints#histórico-de-revisões-deste-documento)
 
 -----
