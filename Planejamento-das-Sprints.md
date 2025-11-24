@@ -334,5 +334,5 @@ O foco principal desta Sprint é construir todas as funcionalidades do perfil **
 | :------------------ | :------------ |
 | **Emmanuel**        | #80           |
 | **João Gabriel**    | #74           |
-| **Zacarias**        |               |
+| **Zacarias**        | #36           |
 | **Leticia**         | #79           |
