@@ -327,6 +327,57 @@ O foco principal desta Sprint é construir todas as funcionalidades do perfil **
 | **Agendar Evento de Beneficiamento como Coletor**         | `[INTEGRATION]`Integrar API e Fronts              | [#112](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/112) | **2**  | [Zacarias Seriano](https://github.com/zacseriano)         |      ✅     |
 | **Histórico de Coletas**         | `[BACKEND]` Endpoint de Histórico único para todos os perfis              | [#116](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/116) | **2**  | [Zacarias Seriano](https://github.com/zacseriano)         |      ✅     |
 | **Histórico de Coletas**         | `[FRONTEND]` Tela de Histórico               | [#117](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/117) | **2**  | [Zacarias Seriano](https://github.com/zacseriano)         |      ✅     |
+ncerramento da Sprint 1 (15 a 27 de Outubro de 2025)
+Sprint Review
+O que foi planejado? Durante a Sprint 2, o principal objetivo foi estruturar o fluxo de funcionalidades do perfil Coletor e Receptor dentro da aplicação RecicleAI, criando a base de telas no front-end e os primeiros endpoints no back-end. As metas planejadas foram:
+
+Desenvolver o fluxo visual completo para Agendamento de Coleta.
+Implementar as telas de Inventário do coletor e receptor 
+Iniciar o desenvolvimento dos serviços de API REST correspondentes às telas criadas.
+Criar Disponibilidade de Coleta como Coletor.
+Entregar o primeiro protótipo funcional hospedado no ambiente online do Render.
+Valor do inventário (moedas verdes)
+O que foi implementado? :
+
+[#25] Criar Disponibilidade de Coleta como Coletor
+[#35] Validar Evento de Entrega para Coletor
+[#10] Inventário para Coletor e Receptor
+[#37] Agendar Evento de Beneficiamento como Coletor
+[#38] Criar disponibilidade de Beneficiamento como Receptor
+[#5] Validar Evento de Beneficiamento para Receptor
+[#11] Histórico de Coletas
+[#36] Sistemas de Moedas Verdes
+Além disso, foi gerada a release v0.1.0
+
+As atividades incluíram:
+
+Integração dos endpoints de inventário e agendamento de coleta.
+Revisão visual e responsividade das telas de coletor e receptor.
+Correção de bugs de estado e atualização dinâmica de componentes.
+Criação e conclusão do milestone “Sprint 2 - Conclusão e Release 1.0”.
+Essa etapa marcou o encerramento oficial das entregas da Sprint 2 
+
+Sprint Retrospective
+“Independente do que descobrirmos, entendemos e verdadeiramente acreditamos que todos fizeram o melhor trabalho que puderam, dados o que sabiam no momento, suas competências e habilidades, os recursos disponíveis, e a situação que se apresentou.” — Kerth, 2001
+
+Problemas Identificados
+Tempo de Integração Subestimado: A equipe enfrentou desafios no tempo necessário para conectar o front-end ao back-end. O esforço de comunicação entre as camadas exigiu revisões de arquitetura e testes adicionais.
+
+Sincronização de Atividades: Em alguns momentos, o desenvolvimento front-end e back-end avançaram em ritmos diferentes, dificultando a integração.
+
+Comunicação Assíncrona Limitada: Alguns gargalos surgiram devido à ausência de feedback rápido entre as tarefas relacionadas (ex.: integração de endpoints em desenvolvimento).
+
+
+Adoção de Reuniões Rápidas Diárias (Checkpoints): Implementar curtas reuniões assíncronas (ou via canal de texto) para acompanhar o progresso e antecipar dependências.
+
+Revisão Contínua de Documentação: Atualizar o Wiki do projeto ao final de cada sprint, documentando as decisões e lições aprendidas.
+
+Integração Gradual e Testes Incrementais: A cada nova feature, priorizar testes parciais de integração para evitar acúmulo de problemas no final da sprint.
+
+Síntese da Retrospectiva
+A Sprint 2 foi bem-sucedida em seus objetivos principais: entregou a base funcional e visual do sistema, estruturou a comunicação inicial com o back-end e garantiu uma primeira versão pública estável. Os problemas encontrados foram essencialmente técnicos e processuais, e as ações planejadas visam melhorar a fluidez do trabalho e a previsibilidade das entregas nas próximas sprints.
+
+O time encerra este ciclo com um aprendizado prático valioso sobre integração, divisão de tarefas e padronização, e entra na Sprint 2 com processos mais maduros e foco em escalabilidade.
 
 ## **Quadro de atividades com testes desenvolvidos**
 
