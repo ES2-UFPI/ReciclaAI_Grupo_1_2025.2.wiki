@@ -327,3 +327,12 @@ O foco principal desta Sprint é construir todas as funcionalidades do perfil **
 | **Agendar Evento de Beneficiamento como Coletor**         | `[INTEGRATION]`Integrar API e Fronts              | [#112](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/112) | **2**  | [Zacarias Seriano](https://github.com/zacseriano)         |      ✅     |
 | **Histórico de Coletas**         | `[BACKEND]` Endpoint de Histórico único para todos os perfis              | [#116](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/116) | **2**  | [Zacarias Seriano](https://github.com/zacseriano)         |      ✅     |
 | **Histórico de Coletas**         | `[FRONTEND]` Tela de Histórico               | [#117](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/117) | **2**  | [Zacarias Seriano](https://github.com/zacseriano)         |      ✅     |
+
+## **Quadro de atividades com testes desenvolvidos**
+
+|       Pessoa        | Task          |
+| :------------------ | :------------ |
+| **Emmanuel**        | #80           |
+| **João Gabriel**    | #74           |
+| **Zacarias**        |               |
+| **Leticia**         | #79           |
