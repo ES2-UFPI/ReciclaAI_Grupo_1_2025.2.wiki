@@ -393,7 +393,7 @@ O time encerra este ciclo com um aprendizado prático valioso sobre integração
 
 |       Pessoa        | Pontos        |   Tasks     |
 | :------------------ | :------------ |:------------|
-| **Emmanuel**        | 1             |             |
+| **Emmanuel**        | 1             | [#62](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/62) Criar endpoint POST de criar entidade Coleta ;[#75](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/75) Criar Endpoint POST de criação de Beneficiamento ;[#80](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/80) Criar endpoint para preencher os itens do EventoBeneficiamento         |
 | **João Gabriel**    | 1             |             |
 | **Zacarias**        | 1             |             |
 | **Leticia**         | 1             |             |
