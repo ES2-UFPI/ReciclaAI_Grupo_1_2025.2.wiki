@@ -327,7 +327,8 @@ O foco principal desta Sprint é construir todas as funcionalidades do perfil **
 | **Agendar Evento de Beneficiamento como Coletor**         | `[INTEGRATION]`Integrar API e Fronts              | [#112](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/112) | **2**  | [Zacarias Seriano](https://github.com/zacseriano)         |      ✅     |
 | **Histórico de Coletas**         | `[BACKEND]` Endpoint de Histórico único para todos os perfis              | [#116](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/116) | **2**  | [Zacarias Seriano](https://github.com/zacseriano)         |      ✅     |
 | **Histórico de Coletas**         | `[FRONTEND]` Tela de Histórico               | [#117](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/117) | **2**  | [Zacarias Seriano](https://github.com/zacseriano)         |      ✅     |
-ncerramento da Sprint 1 (15 a 27 de Outubro de 2025)
+
+
 Sprint Review
 O que foi planejado? Durante a Sprint 2, o principal objetivo foi estruturar o fluxo de funcionalidades do perfil Coletor e Receptor dentro da aplicação RecicleAI, criando a base de telas no front-end e os primeiros endpoints no back-end. As metas planejadas foram:
 
