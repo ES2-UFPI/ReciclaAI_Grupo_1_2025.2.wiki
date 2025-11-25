@@ -395,5 +395,5 @@ O time encerra este ciclo com um aprendizado prático valioso sobre integração
 | :------------------ | :------------ |:------------|
 | **Emmanuel**        | 1.1             | Foram desevolvidos as seguintes tasks: Criar endpoint POST de criar entidade Coleta [#62](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/62) ; Criar Endpoint POST de criação de Beneficiamento [#75](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/75) ; Criar endpoint para preencher os itens do EventoBeneficiamento [#80](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/80)         |
 | **João Gabriel**    | 0.7             | Foram desenvolvidas as seguintes tasks: Criar Endpoint de Listagem de Coleta por Coletor [#63](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/63) ; Criar Tela de Listagem para Beneficiamento por Receptor [#74](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/74)              |
-| **Zacarias**        | 1.1             |             |
+| **Zacarias**        | 1.1             | Foram desenvolvidas tasks envolvendo o frontend e a integração entre o frontend e o backend            |
 | **Leticia**         | 1.1             | endpoint get e post de edição de coleta            |
