@@ -397,3 +397,8 @@ O time encerra este ciclo com um aprendizado prático valioso sobre integração
 | **João Gabriel**    | 0.7             | Foram desenvolvidas as seguintes tasks: Criar Endpoint de Listagem de Coleta por Coletor [#63](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/63) ; Criar Tela de Listagem para Beneficiamento por Receptor [#74](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/74)              |
 | **Zacarias**        | 1.1             | Foram desenvolvidas tasks envolvendo o frontend e a integração entre o frontend e o backend            |
 | **Leticia**         | 1.1             | endpoint get e post de edição de coleta            |
+
+## **Padrões de projeto utilizados**
+
+- DTO(Data Transfer Objetct)
+- Repository
