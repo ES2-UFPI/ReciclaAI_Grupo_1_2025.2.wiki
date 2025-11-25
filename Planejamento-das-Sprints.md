@@ -329,7 +329,7 @@ O foco principal desta Sprint é construir todas as funcionalidades do perfil **
 | **Histórico de Coletas**         | `[FRONTEND]` Tela de Histórico               | [#117](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/117) | **2**  | [Zacarias Seriano](https://github.com/zacseriano)         |      ✅     |
 
 
-Sprint Review
+### **Sprint Review**
 O que foi planejado? Durante a Sprint 2, o principal objetivo foi estruturar o fluxo de funcionalidades do perfil Coletor e Receptor dentro da aplicação RecicleAI, criando a base de telas no front-end e os primeiros endpoints no back-end. As metas planejadas foram:
 
 Desenvolver o fluxo visual completo para Agendamento de Coleta.
@@ -338,7 +338,7 @@ Iniciar o desenvolvimento dos serviços de API REST correspondentes às telas cr
 Criar Disponibilidade de Coleta como Coletor.
 Entregar o primeiro protótipo funcional hospedado no ambiente online do Render.
 Valor do inventário (moedas verdes)
-O que foi implementado? :
+### **O que foi implementado?**
 
 [#25] Criar Disponibilidade de Coleta como Coletor
 [#35] Validar Evento de Entrega para Coletor
@@ -350,7 +350,7 @@ O que foi implementado? :
 [#36] Sistemas de Moedas Verdes
 Além disso, foi gerada a release v0.1.0
 
-As atividades incluíram:
+### **As atividades incluíram:**
 
 Integração dos endpoints de inventário e agendamento de coleta.
 Revisão visual e responsividade das telas de coletor e receptor.
@@ -358,10 +358,10 @@ Correção de bugs de estado e atualização dinâmica de componentes.
 Criação e conclusão do milestone “Sprint 2 - Conclusão e Release 1.0”.
 Essa etapa marcou o encerramento oficial das entregas da Sprint 2 
 
-Sprint Retrospective
+### **Sprint Retrospective**
 “Independente do que descobrirmos, entendemos e verdadeiramente acreditamos que todos fizeram o melhor trabalho que puderam, dados o que sabiam no momento, suas competências e habilidades, os recursos disponíveis, e a situação que se apresentou.” — Kerth, 2001
 
-Problemas Identificados
+### **Problemas Identificados**
 Tempo de Integração Subestimado: A equipe enfrentou desafios no tempo necessário para conectar o front-end ao back-end. O esforço de comunicação entre as camadas exigiu revisões de arquitetura e testes adicionais.
 
 Sincronização de Atividades: Em alguns momentos, o desenvolvimento front-end e back-end avançaram em ritmos diferentes, dificultando a integração.
@@ -375,7 +375,7 @@ Revisão Contínua de Documentação: Atualizar o Wiki do projeto ao final de ca
 
 Integração Gradual e Testes Incrementais: A cada nova feature, priorizar testes parciais de integração para evitar acúmulo de problemas no final da sprint.
 
-Síntese da Retrospectiva
+### **Síntese da Retrospectiva**
 A Sprint 2 foi bem-sucedida em seus objetivos principais: entregou a base funcional e visual do sistema, estruturou a comunicação inicial com o back-end e garantiu uma primeira versão pública estável. Os problemas encontrados foram essencialmente técnicos e processuais, e as ações planejadas visam melhorar a fluidez do trabalho e a previsibilidade das entregas nas próximas sprints.
 
 O time encerra este ciclo com um aprendizado prático valioso sobre integração, divisão de tarefas e padronização, e entra na Sprint 2 com processos mais maduros e foco em escalabilidade.
