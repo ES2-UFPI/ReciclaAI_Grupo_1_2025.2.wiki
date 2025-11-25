@@ -348,7 +348,7 @@ Valor do inventário (moedas verdes)
 [#5] Validar Evento de Beneficiamento para Receptor
 [#11] Histórico de Coletas
 [#36] Sistemas de Moedas Verdes
-Além disso, foi gerada a release v0.1.0
+Além disso, foi gerada a release v1.0
 
 ### **As atividades incluíram:**
 
