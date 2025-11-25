@@ -394,6 +394,6 @@ O time encerra este ciclo com um aprendizado prático valioso sobre integração
 |       Pessoa        | Pontos        |   Tasks     |
 | :------------------ | :------------ |:------------|
 | **Emmanuel**        | 1             | Foram desevolvidos as seguintes tasks: Criar endpoint POST de criar entidade Coleta [#62](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/62) ; Criar Endpoint POST de criação de Beneficiamento [#75](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/75) ; Criar endpoint para preencher os itens do EventoBeneficiamento [#80](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/80)         |
-| **João Gabriel**    | 1             |             |
+| **João Gabriel**    | 1             | Foram desenvolvidas as seguintes tasks: Criar Endpoint de Listagem de Coleta por Coletor [#63](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/63) ; Criar Tela de Listagem para Beneficiamento por Receptor [#74](https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/issues/74)              |
 | **Zacarias**        | 1             |             |
 | **Leticia**         | 1             | endpoint get e post de edição de coleta            |
