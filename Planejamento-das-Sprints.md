@@ -387,3 +387,12 @@ O time encerra este ciclo com um aprendizado prático valioso sobre integração
 | **João Gabriel**    | #74           |
 | **Zacarias**        | #36           |
 | **Leticia**         | #79           |
+
+## **Quadro de Pontos**
+
+|       Pessoa        | Pontos        |   Tasks     |
+| :------------------ | :------------ |:------------|
+| **Emmanuel**        | 1             |             |
+| **João Gabriel**    | 1             |             |
+| **Zacarias**        | 1             |             |
+| **Leticia**         | 1             |             |
