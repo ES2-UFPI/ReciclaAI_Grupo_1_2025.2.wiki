@@ -402,12 +402,12 @@ O time encerra este ciclo com um aprendizado prático valioso sobre integração
 
 ### 1. Padrão Service
 
-O padrão Service é utilizado para encapsular a lógica de negócios. Cada classe representa um serviço específico, como RecompensaColetorService e ReceptorService. Ele atua como uma camada intermediária entre os controladores e os repositórios. ArquivoExemplo(https://google.com)
+O padrão Service é utilizado para encapsular a lógica de negócios. Cada classe representa um serviço específico, como RecompensaColetorService e ReceptorService. Ele atua como uma camada intermediária entre os controladores e os repositórios. Arquivo Exemplo (https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/blob/main/backend/src/main/java/br/ufpi/recicle_ai/controller/receptor/ReceptorController.java)
 
 ### 2. Padrão Repository
 
-O padrão Repository é usado para abstrair a lógica de acesso a dados. Cada classe gerencia as operações de persistência, como ReceptorRepository e ProdutorRepository. ArquivoExemplo(https://google.com)
+O padrão Repository é usado para abstrair a lógica de acesso a dados. Cada classe gerencia as operações de persistência, como ReceptorRepository e ProdutorRepository. Arquivo Exemplo (https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/blob/main/backend/src/main/java/br/ufpi/recicle_ai/controller/receptor/ReceptorController.java)
 
 ### 3. Padrão DTO
 
-O padrão DTO (Data Transfer Object) é utilizado para transferir dados entre diferentes camadas de uma aplicação, reduzindo o número de chamadas e encapsulando os dados necessários. ArquivoExemplo(https://google.com)
+O padrão DTO (Data Transfer Object) é utilizado para transferir dados entre diferentes camadas de uma aplicação, reduzindo o número de chamadas e encapsulando os dados necessários. Arquivo Exemplo (https://github.com/ES2-UFPI/ReciclaAI_Grupo_1_2025.2/blob/main/backend/src/main/java/br/ufpi/recicle_ai/service/ReceptorService.java)
