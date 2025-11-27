@@ -400,6 +400,6 @@ O time encerra este ciclo com um aprendizado prático valioso sobre integração
 
 ## **Padrões de projeto utilizados**
 
-# 1. Padrão Service
+### 1. Padrão Service
 
 O padrão Service
